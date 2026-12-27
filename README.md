@@ -12,14 +12,14 @@ An unofficial Android companion app for Last Asylum. It is not made or endorsed 
 
 This is a test build, so Android may warn that it comes from an unknown developer.
 
-## What's new in 0.5.0
+## What's new in 0.6.0
 
-- **Ask to join.** You no longer need to send an admin your email first. Sign in, enter your in-game name and tap **Ask to join**.
-- **Admins** see who is waiting and can approve or decline.
-- **Enemy alliance alerts.** Get told when an enemy alliance's shields drop.
-- **How to use.** A guide inside the app.
+- The app speaks English, Polish, German, Swedish, French and Spanish. It follows your phone, or pick one under **Language**. The translations are machine made, so tell us about wrong game terms.
+- **Request a language** if yours is missing.
+- The app finds new versions itself. When one is ready, tap **Update**. Android may ask you to confirm, and closes the app to update it.
+- A **What's new** card after each update.
 
-Everyone should update: an older version that saves your Watch list will erase your enemy alliance choices.
+**Updating from 0.5.0 or earlier:** install 0.6.0 by hand, over the top of the old app. Later versions are found for you.
 
 ## How to use
 
