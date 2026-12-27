@@ -12,14 +12,13 @@ An unofficial Android companion app for Last Asylum. It is not made or endorsed 
 
 This is a test build, so Android may warn that it comes from an unknown developer.
 
-## What's new in 0.8.0
+## What's new in 0.8.1
 
-- Admins can mark up to two enemy alliances as attack targets on **War targets**. Their squads and shields are collected, so they are ready before an attack.
-- You can track an alliance from **War targets**. Ones nobody tracks are marked there.
+- Watched and marked players now say when their data is not refreshing, because nobody tracks their alliance.
 
-**Updating from 0.6.0:** the app finds this version itself. Tap **Update**.
+**Updating from 0.6.0 or later:** the app finds this version itself. Tap **Update**.
 
-**Updating from 0.5.0 or earlier:** install 0.8.0 by hand, over the top of the old app. Later versions are found for you.
+**Updating from 0.5.0 or earlier:** install 0.8.1 by hand, over the top of the old app. Later versions are found for you.
 
 ## How to use
 
@@ -38,6 +37,7 @@ You can cancel your request while it is waiting. Admins see your name and email 
 - Search by name, or filter by **Targets**, **Watching**, shield state, alliance tag or title.
 - Sort by **Strongest**, **Weakest**, **Nearest** or **Latest scan**. **Nearest** needs your base: tap **⋮**, then **My base**.
 - **Share list** sends what you see to your alliance chat.
+- A watched or marked player marked **Not refreshing** is in an alliance nobody tracks. Track it to keep them up to date.
 - A shield reading is only as good as its age. Check how old it is before you act on it.
 
 ### Player pages
