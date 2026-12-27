@@ -4,6 +4,8 @@ An unofficial Android companion app for Last Asylum. It is not made or endorsed 
 
 ## Install
 
+**Updating from 0.3.0 or earlier:** uninstall the old app once before installing. You will need to sign in and enter your tracker key again.
+
 1. On your Android phone (Android 8 or later), open the [latest release](../../releases/latest) and download `asylum-companion.apk`.
 2. Open the file. If Android asks, allow your browser to install apps, then tap **Install**.
 3. Open the app and sign in with Google.
