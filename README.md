@@ -12,13 +12,13 @@ An unofficial Android companion app for Last Asylum. It is not made or endorsed 
 
 This is a test build, so Android may warn that it comes from an unknown developer.
 
-## What's new in 0.8.1
+## What's new in 0.9.0
 
-- Watched and marked players now say when their data is not refreshing, because nobody tracks their alliance.
+- Reminders to shield before Saturday's raid day and Kingdom War.
 
 **Updating from 0.6.0 or later:** the app finds this version itself. Tap **Update**.
 
-**Updating from 0.5.0 or earlier:** install 0.8.1 by hand, over the top of the old app. Later versions are found for you.
+**Updating from 0.5.0 or earlier:** install 0.9.0 by hand, over the top of the old app. Later versions are found for you.
 
 ## How to use
 
@@ -62,6 +62,12 @@ With your own tracker key you can also look up any alliance on the spot.
 - **One player:** open their page and turn on **Watch**. You are told if they have no shield or have moved. Up to 20 players.
 - **Enemy alliances:** on **War targets**, pick them and turn on **Alert me when their shields drop**.
 - Alerts only work for players in tracked alliances. Allow notifications for the app.
+
+### War-day reminders
+
+- The app reminds alliance members to shield on Friday at 21:00 UTC and again on Saturday at 05:00 UTC.
+- They are on unless you turn them off: tap **⋮** on the player list, then **War-day reminders**.
+- Allow notifications for the app.
 
 ### Your tracker key
 
