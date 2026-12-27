@@ -12,14 +12,14 @@ An unofficial Android companion app for Last Asylum. It is not made or endorsed 
 
 This is a test build, so Android may warn that it comes from an unknown developer.
 
-## What's new in 0.6.0
+## What's new in 0.8.0
 
-- The app speaks English, Polish, German, Swedish, French and Spanish. It follows your phone, or pick one under **Language**. The translations are machine made, so tell us about wrong game terms.
-- **Request a language** if yours is missing.
-- The app finds new versions itself. When one is ready, tap **Update**. Android may ask you to confirm, and closes the app to update it.
-- A **What's new** card after each update.
+- Admins can mark up to two enemy alliances as attack targets on **War targets**. Their squads and shields are collected, so they are ready before an attack.
+- You can track an alliance from **War targets**. Ones nobody tracks are marked there.
 
-**Updating from 0.5.0 or earlier:** install 0.6.0 by hand, over the top of the old app. Later versions are found for you.
+**Updating from 0.6.0:** the app finds this version itself. Tap **Update**.
+
+**Updating from 0.5.0 or earlier:** install 0.8.0 by hand, over the top of the old app. Later versions are found for you.
 
 ## How to use
 
@@ -52,6 +52,8 @@ You can cancel your request while it is waiting. Admins see your name and email 
 1. Tap **War targets**.
 2. Pick the enemy alliances.
 3. The list shows who is worth hitting. Players without a shield check in the last 6 hours are left off.
+4. To start collecting an alliance nobody tracks yet, tap **Track this alliance**. This needs a working tracker key.
+5. Admins can mark up to two tracked alliances as attack targets, to collect their squads and shields.
 
 With your own tracker key you can also look up any alliance on the spot.
 
@@ -83,7 +85,7 @@ Tap **Browse and search** to look up servers, alliances and players with your ow
 - Check the name and email address before you tap **Approve**. Anyone can type any name.
 - You can also invite someone by the email address of their Google account.
 - Removing a member ends their access straight away.
-- Tracked alliances are set under **My tracker key**, up to 8 of them.
+- Tracked alliances are set under **My tracker key** or in **War targets**, up to 8 of them.
 
 ## Privacy and game rules
 
